@@ -39,12 +39,6 @@ income-expense-tracker/
 2. Open `index.html` in any web browser (double-click the file).
 3. No installation or server is needed.
 
-## Screenshots
-
-_Add screenshots of the project here._
-
-- Desktop view: `screenshots/desktop.png`
-- Mobile view: `screenshots/mobile.png`
 
 ## AI Assistance Disclosure
 
